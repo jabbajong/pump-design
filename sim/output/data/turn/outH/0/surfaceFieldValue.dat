@@ -1,0 +1,6300 @@
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00011299435   	3.05112060e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0002259887    	3.03993615e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00033898305   	3.03264546e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0004519774    	3.02219912e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00056497175   	3.01201990e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0006779661    	3.00210670e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00079096045   	2.99201013e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0009039548    	2.98026710e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00101694915   	2.96927700e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0011299435    	2.95888184e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00124293785   	2.94621185e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0013559322    	2.93473760e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00146892655   	2.92226486e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0015819209    	2.91033758e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00169491525   	2.89762367e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0018079096    	2.88575937e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00192090395   	2.87084625e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0020338983    	2.85877462e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00214689265   	2.84472363e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.002259887     	2.83132984e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00237288135   	2.81713233e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0024858757    	2.80378045e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00259887005   	2.78856911e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0027118644    	2.77394490e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00282485875   	2.76036504e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0029378531    	2.74481698e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00305084745   	2.73139251e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0031638418    	2.71671123e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00327683615   	2.70446531e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0033898305    	2.68970476e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00350282485   	2.67817149e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0036158192    	2.66581361e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00372881355   	2.65450702e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0038418079    	2.64322051e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00395480225   	2.63439265e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0040677966    	2.62419991e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00418079095   	2.61841766e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0042937853    	2.61027186e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00440677965   	2.60725893e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.004519774     	2.60372389e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00463276835   	2.60302179e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0047457627    	2.60174914e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00485875705   	2.60433823e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0049717514    	2.60860471e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00508474575   	2.61179132e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0051977401    	2.62007706e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00531073445   	2.62648092e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0054237288    	2.63534598e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00553672315   	2.64339890e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0056497175    	2.65393013e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00576271185   	2.66399181e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0058757062    	2.67579795e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00598870055   	2.68510312e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0061016949    	2.69788505e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00621468925   	2.70717573e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0063276836    	2.71788265e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00644067795   	2.72849001e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0065536723    	2.73700717e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00666666665   	2.74651710e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.006779661     	2.75361783e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00689265535   	2.76094058e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0070056497    	2.76761452e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00711864405   	2.77360660e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0072316384    	2.77873724e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00734463275   	2.78265268e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0074576271    	2.78860812e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00757062145   	2.79078478e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0076836158    	2.79346241e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00779661015   	2.79365721e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0079096045    	2.79588439e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00802259885   	2.79524123e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0081355932    	2.79498852e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00824858755   	2.79435572e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0083615819    	2.79169380e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00847457625   	2.79049961e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0085875706    	2.78705546e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00870056495   	2.78247259e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0088135593    	2.77969537e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00892655365   	2.77396632e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.009039548     	2.77012594e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00915254235   	2.76392536e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0092655367    	2.75806579e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00937853105   	2.75180850e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0094915254    	2.74588610e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00960451975   	2.74003423e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0097175141    	2.73126690e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00983050845   	2.72455528e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0099435028    	2.71710625e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01005649715   	2.70878654e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0101694915    	2.70104647e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01028248585   	2.69016047e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0103954802    	2.68293179e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01050847455   	2.67322891e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0106214689    	2.66403035e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01073446325   	2.65582987e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0108474576    	2.64441052e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01096045195   	2.63757949e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0110734463    	2.62552023e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01118644065   	2.61784153e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.011299435     	2.60631899e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01141242935   	2.59771174e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0115254237    	2.58726612e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01163841805   	2.57680228e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0117514124    	2.56790404e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01186440675   	2.55652830e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0119774011    	2.54811216e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01209039545   	2.53718957e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0122033898    	2.52661698e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01231638415   	2.51810004e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0124293785    	2.50601269e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01254237285   	2.49695699e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0126553672    	2.48751571e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01276836155   	2.47756150e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0128813559    	2.46747538e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01299435025   	2.45793102e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0131073446    	2.44968554e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01322033895   	2.43983531e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0133333333    	2.43008294e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01344632765   	2.42125331e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.013559322     	2.41262098e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01367231635   	2.40467566e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0137853107    	2.39518625e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01389830505   	2.38637497e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0140112994    	2.37852739e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01412429375   	2.36865005e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0142372881    	2.36214755e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01435028245   	2.35326557e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0144632768    	2.34542204e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01457627115   	2.33693727e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0146892655    	2.33112636e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01480225985   	2.32201190e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0149152542    	2.31654147e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01502824855   	2.30950646e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0151412429    	2.30000062e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01525423725   	2.29403545e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0153672316    	2.28564345e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01548022595   	2.28158484e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0155932203    	2.27209219e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01570621465   	2.26907024e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.015819209     	2.25972585e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01593220335   	2.25354556e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0160451977    	2.24781968e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01615819205   	2.23987700e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0162711864    	2.23563478e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01638418075   	2.22743420e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0164971751    	2.22416725e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01661016945   	2.21574980e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0167231638    	2.21161012e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01683615815   	2.20435030e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0169491525    	2.19865371e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01706214685   	2.19518328e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0171751412    	2.18808661e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01728813555   	2.18340925e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0174011299    	2.17698566e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01751412425   	2.17022175e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0176271186    	2.16651231e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01774011295   	2.15997690e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0178531073    	2.15497073e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01796610165   	2.15169148e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.018079096     	2.14480041e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01819209035   	2.14220315e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0183050847    	2.13547562e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01841807905   	2.13194027e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0185310734    	2.12653327e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01864406775   	2.12232558e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0187570621    	2.11949995e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01887005645   	2.11330006e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0189830508    	2.11237898e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01909604515   	2.10674306e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0192090395    	2.10317673e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01932203385   	2.10047834e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0194350282    	2.09616356e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01954802255   	2.09422545e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0196610169    	2.08923661e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01977401125   	2.08920121e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0198870056    	2.08487439e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01999999995   	2.08325548e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0201129943    	2.08071062e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02022598865   	2.07825917e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.020338983     	2.07556080e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02045197735   	2.07516824e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0205649717    	2.07214959e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02067796605   	2.07211498e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0207909604    	2.07099688e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02090395475   	2.07049901e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0210169491    	2.06970285e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02112994345   	2.06748236e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0212429378    	2.06840861e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02135593215   	2.06631009e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0214689265    	2.06785936e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02158192085   	2.06807896e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0216949152    	2.06766265e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02180790955   	2.06756998e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0219209039    	2.06798336e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02203389825   	2.07016770e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0221468926    	2.06776656e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02225988695   	2.07113910e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0223728813    	2.07150651e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02248587565   	2.07089036e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02259887      	2.07415321e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02271186435   	2.07253040e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0228248587    	2.07693092e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02293785305   	2.07831207e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0230508474    	2.07744188e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02316384175   	2.08080934e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0232768361    	2.08062704e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02338983045   	2.08426720e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0235028248    	2.08606701e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02361581915   	2.08902777e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0237288135    	2.09090694e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02384180785   	2.09379932e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0239548022    	2.09432541e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02406779655   	2.09743693e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0241807909    	2.09840847e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02429378525   	2.10084120e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0244067796    	2.10195799e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02451977395   	2.10534982e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0246327683    	2.10651920e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02474576265   	2.10913694e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.024858757     	2.11202621e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02497175135   	2.11280780e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0250847457    	2.11719293e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02519774005   	2.11532621e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0253107344    	2.12131106e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02542372875   	2.11953867e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0255367231    	2.12384520e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02564971745   	2.12464857e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0257627118    	2.12458245e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02587570615   	2.12806969e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0259887005    	2.12619656e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02610169485   	2.12966286e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0262146892    	2.13002206e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02632768355   	2.13014274e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0264406779    	2.13053117e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02655367225   	2.13069757e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0266666666    	2.13134767e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02677966095   	2.13167518e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0268926553    	2.13215252e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02700564965   	2.12980280e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.027118644     	2.13181154e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02723163835   	2.12921870e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0273446327    	2.12911073e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02745762705   	2.12865910e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0275706214    	2.12603528e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02768361575   	2.12650896e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0277966101    	2.12299847e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02790960445   	2.12094569e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0280225988    	2.11910171e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02813559315   	2.11657123e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0282485875    	2.11207806e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02836158185   	2.11093848e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0284745762    	2.10752285e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02858757055   	2.10200683e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0287005649    	2.10027762e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02881355925   	2.09705348e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0289265536    	2.09188854e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02903954795   	2.08897021e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0291525423    	2.08441867e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02926553665   	2.08040914e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.029378531     	2.07597208e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02949152535   	2.07253907e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0296045197    	2.06847332e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02971751405   	2.06572970e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0298305084    	2.05935262e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02994350275   	2.05778606e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0300564971    	2.05112241e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03016949145   	2.04702958e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0302824858    	2.04414301e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03039548015   	2.03888549e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0305084745    	2.03501001e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03062146885   	2.03583037e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0307344632    	2.02780608e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03084745755   	2.02450116e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0309604519    	2.01914144e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03107344625   	2.01237514e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0311864406    	2.01143023e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03129943495   	2.00508807e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0314124293    	2.00124643e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03152542365   	1.99659808e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.031638418     	1.99225766e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03175141235   	1.98812308e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0318644067    	1.98445686e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03197740105   	1.97840499e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0320903954    	1.97733944e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03220338975   	1.97035907e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0323163841    	1.96670075e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03242937845   	1.96216270e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0325423728    	1.95732483e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03265536715   	1.95354682e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0327683615    	1.94962629e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03288135585   	1.94584225e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0329943502    	1.93894155e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03310734455   	1.93791372e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0332203389    	1.93367720e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03333333325   	1.93003349e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0334463276    	1.92888091e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03355932195   	1.92330833e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0336723163    	1.92019378e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03378531065   	1.91558522e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.033898305     	1.91319980e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03401129935   	1.91012745e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0341242937    	1.90806865e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03423728805   	1.90487482e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0343502824    	1.90341875e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03446327675   	1.90197862e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0345762711    	1.89926253e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03468926545   	1.89944658e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0348022598    	1.89504688e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03491525415   	1.89525663e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0350282485    	1.89270968e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03514124285   	1.89314679e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0352542372    	1.89014231e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03536723155   	1.89140196e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0354802259    	1.88846400e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03559322025   	1.89128662e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0357062146    	1.88778784e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03581920895   	1.88931787e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0359322033    	1.89287580e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03604519765   	1.89065271e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.036158192     	1.89513679e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03627118635   	1.89422767e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0363841807    	1.89858891e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03649717505   	1.89891723e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0366101694    	1.90176331e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03672316375   	1.90358817e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0368361581    	1.90571261e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03694915245   	1.90865069e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0370621468    	1.91182252e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03717514115   	1.91380187e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0372881355    	1.92002600e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03740112985   	1.92091452e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0375141242    	1.92900305e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03762711855   	1.93163163e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0377401129    	1.93809885e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03785310725   	1.94127920e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0379661016    	1.94842471e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03807909595   	1.95041045e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0381920903    	1.95610913e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03830508465   	1.96224999e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.038418079     	1.96776823e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03853107335   	1.97463900e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0386440677    	1.98055183e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03875706205   	1.98698954e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0388700564    	1.99333101e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03898305075   	1.99969349e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0390960451    	2.00482268e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03920903945   	2.01334144e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0393220338    	2.01897457e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03943502815   	2.02660144e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0395480225    	2.03330102e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03966101685   	2.03928618e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0397740112    	2.04618359e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03988700555   	2.05389647e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0399999999    	2.06130209e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04011299425   	2.06496063e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0402259886    	2.07443941e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04033898295   	2.08075746e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0404519773    	2.08936488e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04056497165   	2.09206118e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.040677966     	2.10127510e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04079096035   	2.10937375e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0409039547    	2.11209095e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04101694905   	2.12227213e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0411299434    	2.12704603e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04124293775   	2.13390998e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0413559321    	2.14122823e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04146892645   	2.14665462e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0415819208    	2.15218457e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04169491515   	2.15752713e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0418079095    	2.16523806e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04192090385   	2.16835604e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0420338982    	2.17488731e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04214689255   	2.17916212e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0422598869    	2.18499682e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04237288125   	2.19040025e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0424858756    	2.19726221e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04259886995   	2.19797623e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0427118643    	2.20558544e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04282485865   	2.20871928e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.042937853     	2.21387326e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04305084735   	2.21815304e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0431638417    	2.22300027e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04327683605   	2.22525338e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0433898304    	2.22810061e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04350282475   	2.23233465e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0436158191    	2.23221727e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04372881345   	2.23770677e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0438418078    	2.23926192e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04395480215   	2.24355172e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0440677965    	2.24335721e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04418079085   	2.24843880e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0442937852    	2.24955897e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04440677955   	2.25152177e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0445197739    	2.25288428e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04463276825   	2.25537746e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0447457626    	2.25534096e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04485875695   	2.25863566e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0449717513    	2.25781239e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04508474565   	2.26099760e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04519774      	2.26165558e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04531073435   	2.26411739e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0454237287    	2.26317102e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04553672305   	2.26538405e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0456497174    	2.26740443e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04576271175   	2.26602171e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0458757061    	2.26974560e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04598870045   	2.26967285e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0461016948    	2.26965901e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04621468915   	2.26992022e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0463276835    	2.27107989e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04644067785   	2.27133080e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0465536722    	2.27379353e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04666666655   	2.27369752e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0467796609    	2.27721613e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04689265525   	2.27725887e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0470056496    	2.27936684e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04711864395   	2.28237561e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0472316383    	2.28370411e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04734463265   	2.28678948e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.047457627     	2.28795527e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04757062135   	2.29025833e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0476836157    	2.29196511e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04779661005   	2.29438790e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0479096044    	2.29627546e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04802259875   	2.29797448e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0481355931    	2.30300389e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04824858745   	2.30408936e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0483615818    	2.30731273e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04847457615   	2.30760503e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0485875705    	2.31141834e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04870056485   	2.31201824e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0488135592    	2.31361769e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04892655355   	2.31642457e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0490395479    	2.31609995e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04915254225   	2.31822294e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0492655366    	2.31884081e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04937853095   	2.31762687e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0494915253    	2.31920649e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04960451965   	2.31828406e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.049717514     	2.31853158e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04983050835   	2.31806607e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0499435027    	2.31695893e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05005649705   	2.31562983e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0501694914    	2.31600607e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05028248575   	2.31539721e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0503954801    	2.31175069e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05050847445   	2.31155355e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0506214688    	2.30842615e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05073446315   	2.30769819e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0508474575    	2.30429630e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05096045185   	2.29857384e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0510734462    	2.29829530e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05118644055   	2.29400137e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0512994349    	2.29011261e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05141242925   	2.28912702e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0515254236    	2.28276364e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05163841795   	2.28328869e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0517514123    	2.27598318e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05186440665   	2.27546881e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.051977401     	2.26863966e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05209039535   	2.26686394e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0522033897    	2.26169374e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05231638405   	2.25685970e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0524293784    	2.25465033e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05254237275   	2.24832758e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0526553671    	2.24585727e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05276836145   	2.24023504e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0528813558    	2.23503321e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05299435015   	2.23253942e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0531073445    	2.22523320e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05322033885   	2.22122675e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0533333332    	2.21704428e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05344632755   	2.21218138e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0535593219    	2.20700612e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05367231625   	2.20246842e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0537853106    	2.19847738e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05389830495   	2.19320479e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0540112993    	2.18719568e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05412429365   	2.18286580e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.054237288     	2.17747262e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05435028235   	2.17393820e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0544632767    	2.16766001e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05457627105   	2.16285342e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0546892654    	2.15753282e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05480225975   	2.15150411e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0549152541    	2.14735994e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05502824845   	2.14110242e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0551412428    	2.13606468e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05525423715   	2.12993568e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0553672315    	2.12613046e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05548022585   	2.11857434e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0555932202    	2.11541534e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05570621455   	2.10884403e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0558192089    	2.10163169e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05593220325   	2.09644681e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0560451976    	2.08880199e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05615819195   	2.08572544e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0562711863    	2.07674240e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05638418065   	2.07395198e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.056497175     	2.06482359e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05661016935   	2.05831240e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0567231637    	2.05256704e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05683615805   	2.04429686e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0569491524    	2.03894751e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05706214675   	2.03081579e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0571751411    	2.02517314e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05728813545   	2.01587155e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0574011298    	2.01024443e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05751412415   	2.00135525e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0576271185    	1.99329135e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05774011285   	1.98765132e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0578531072    	1.97854594e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05796610155   	1.97131757e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0580790959    	1.96196431e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05819209025   	1.95226663e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0583050846    	1.94523878e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05841807895   	1.93468670e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0585310733    	1.92663497e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05864406765   	1.91880388e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.058757062     	1.90799000e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05887005635   	1.90063588e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0589830507    	1.88947962e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05909604505   	1.88097529e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0592090394    	1.87019916e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05932203375   	1.86035850e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0594350281    	1.85171814e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05954802245   	1.84053222e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0596610168    	1.83259039e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05977401115   	1.82025855e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0598870055    	1.81044281e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05999999985   	1.80014318e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0601129942    	1.78871178e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06022598855   	1.77962093e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0603389829    	1.76604121e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06045197725   	1.75817505e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0605649716    	1.74562160e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06067796595   	1.73598080e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0607909603    	1.72500924e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06090395465   	1.71327316e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.061016949     	1.70219066e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06112994335   	1.69193663e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0612429377    	1.67985444e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06135593205   	1.66934541e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0614689264    	1.65950677e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06158192075   	1.64869597e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0616949151    	1.63818529e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06180790945   	1.62546617e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0619209038    	1.61645577e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06203389815   	1.60306417e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0621468925    	1.59503034e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06225988685   	1.58396946e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0623728812    	1.57366302e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06248587555   	1.56199708e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0625988699    	1.55203585e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06271186425   	1.54339003e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0628248586    	1.52946101e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06293785295   	1.52223729e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0630508473    	1.51149364e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06316384165   	1.49937045e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.063276836     	1.49270866e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06338983035   	1.47915585e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0635028247    	1.47322336e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06361581905   	1.46332592e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0637288134    	1.45152412e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06384180775   	1.44456809e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0639548021    	1.43282940e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06406779645   	1.42666831e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0641807908    	1.41771709e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06429378515   	1.41046215e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0644067795    	1.40250458e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06451977385   	1.39553015e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0646327682    	1.38576647e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06474576255   	1.37963787e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0648587569    	1.37118179e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06497175125   	1.36479249e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0650847456    	1.35696185e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06519773995   	1.35239209e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0653107343    	1.34490963e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06542372865   	1.33980016e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.065536723     	1.33546851e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06564971735   	1.32908749e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0657627117    	1.32681963e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06587570605   	1.31764917e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0659887004    	1.31823998e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06610169475   	1.31030791e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0662146891    	1.30911984e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06632768345   	1.30539628e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0664406778    	1.29977951e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06655367215   	1.30000511e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0666666665    	1.29349724e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06677966085   	1.29396986e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0668926552    	1.29154262e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06700564955   	1.28875777e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0671186439    	1.28707596e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06723163825   	1.28508004e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0673446326    	1.28471994e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06745762695   	1.28448233e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0675706213    	1.28477200e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06768361565   	1.28253887e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06779661      	1.28562512e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06790960435   	1.28376925e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0680225987    	1.28606823e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06813559305   	1.28788010e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0682485874    	1.28769331e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06836158175   	1.29240327e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0684745761    	1.29246253e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06858757045   	1.29437769e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0687005648    	1.29752464e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06881355915   	1.30040186e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0689265535    	1.30148381e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06903954785   	1.30656157e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0691525422    	1.30966858e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06926553655   	1.31087322e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0693785309    	1.31673106e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06949152525   	1.32046372e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0696045196    	1.32276011e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06971751395   	1.32859689e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0698305083    	1.33067917e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06994350265   	1.33612950e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.070056497     	1.33906642e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07016949135   	1.34487224e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0702824857    	1.34952467e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07039548005   	1.35549239e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0705084744    	1.35827212e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07062146875   	1.36541240e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0707344631    	1.36745411e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07084745745   	1.37305133e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0709604518    	1.37812384e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07107344615   	1.38293618e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0711864405    	1.38784288e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07129943485   	1.39975998e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0714124292    	1.39961479e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07152542355   	1.40633964e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0716384179    	1.41019851e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07175141225   	1.41218106e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0718644066    	1.42097692e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07197740095   	1.42368905e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0720903953    	1.42953736e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07220338965   	1.43350132e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.072316384     	1.43896097e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07242937835   	1.44342973e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0725423727    	1.44920120e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07265536705   	1.45204074e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0727683614    	1.46037958e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07288135575   	1.46171274e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0729943501    	1.46732596e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07310734445   	1.47098653e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0732203388    	1.47508757e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07333333315   	1.47955626e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0734463275    	1.48410503e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07355932185   	1.48871590e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0736723162    	1.48893578e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07378531055   	1.49599490e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0738983049    	1.49931210e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07401129925   	1.50344741e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0741242936    	1.50987460e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07423728795   	1.51088370e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0743502823    	1.51519078e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07446327665   	1.51656892e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.074576271     	1.52077639e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07468926535   	1.52405066e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0748022597    	1.52786617e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07491525405   	1.53070019e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0750282484    	1.53487006e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07514124275   	1.53867029e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0752542371    	1.54198120e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07536723145   	1.54624888e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0754802258    	1.54721026e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07559322015   	1.55117060e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0757062145    	1.55340842e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07581920885   	1.55727063e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0759322032    	1.55785423e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07604519755   	1.56289872e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0761581919    	1.56229640e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07627118625   	1.56838046e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0763841806    	1.56644887e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07649717495   	1.57106291e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0766101693    	1.57605315e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07672316365   	1.57567424e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.076836158     	1.58210828e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07694915235   	1.58143182e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0770621467    	1.58725361e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07717514105   	1.58731205e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0772881354    	1.59089964e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07740112975   	1.59250191e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0775141241    	1.59379061e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07762711845   	1.59632904e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0777401128    	1.59871455e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07785310715   	1.59898966e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0779661015    	1.60414961e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07807909585   	1.60303506e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0781920902    	1.61004960e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07830508455   	1.60947162e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0784180789    	1.61379242e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07853107325   	1.61450021e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0786440676    	1.61845349e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07875706195   	1.61724545e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0788700563    	1.61942187e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07898305065   	1.62268419e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.079096045     	1.62433384e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07920903935   	1.62803975e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0793220337    	1.62988947e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07943502805   	1.63188206e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0795480224    	1.63457702e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07966101675   	1.63617415e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0797740111    	1.63714271e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07988700545   	1.64113576e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0799999998    	1.64181421e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08011299415   	1.64523034e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0802259885    	1.64699170e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08033898285   	1.64815569e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0804519772    	1.65000210e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08056497155   	1.65324962e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0806779659    	1.65584482e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08079096025   	1.65371793e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0809039546    	1.65894551e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08101694895   	1.65967865e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0811299433    	1.66319539e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08124293765   	1.66053051e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.081355932     	1.66438548e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08146892635   	1.66859969e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0815819207    	1.66510545e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08169491505   	1.67144763e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0818079094    	1.67086083e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08192090375   	1.67348311e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0820338981    	1.67541116e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08214689245   	1.67631911e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0822598868    	1.67666223e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08237288115   	1.67719737e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0824858755    	1.68065433e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08259886985   	1.67843636e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0827118642    	1.68029077e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08282485855   	1.68010266e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0829378529    	1.68107822e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08305084725   	1.68245815e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0831638416    	1.68466182e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08327683595   	1.68079408e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0833898303    	1.68415868e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08350282465   	1.68285413e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.083615819     	1.68397729e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08372881335   	1.68400675e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0838418077    	1.68477009e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08395480205   	1.68275134e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0840677964    	1.68162608e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08418079075   	1.68198570e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0842937851    	1.67727130e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08440677945   	1.67909082e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0845197738    	1.67689288e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08463276815   	1.67739229e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0847457625    	1.67286724e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08485875685   	1.67475815e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0849717512    	1.67202086e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08508474555   	1.67033566e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0851977399    	1.66720199e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08531073425   	1.66674888e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0854237286    	1.66218493e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08553672295   	1.66242021e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0856497173    	1.65729002e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08576271165   	1.65740131e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.085875706     	1.65427982e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08598870035   	1.65374582e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0861016947    	1.64849545e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08621468905   	1.64735669e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0863276834    	1.64653882e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08644067775   	1.64074919e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0865536721    	1.64180612e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08666666645   	1.63775345e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0867796608    	1.63420923e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08689265515   	1.63035717e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0870056495    	1.62801034e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08711864385   	1.62418534e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0872316382    	1.62334680e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08734463255   	1.61907070e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0874576269    	1.61918313e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08757062125   	1.61473105e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0876836156    	1.61278551e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08779660995   	1.61178514e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0879096043    	1.60793802e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08802259865   	1.60741806e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.088135593     	1.60317776e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08824858735   	1.60088061e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0883615817    	1.59697090e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08847457605   	1.59483424e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0885875704    	1.59161345e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08870056475   	1.58841883e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0888135591    	1.58971629e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08892655345   	1.58495675e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0890395478    	1.58412663e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08915254215   	1.57839322e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0892655365    	1.57834739e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08937853085   	1.57397049e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0894915252    	1.57136001e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08960451955   	1.57054200e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0897175139    	1.56567783e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08983050825   	1.56462896e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0899435026    	1.56124164e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09005649695   	1.55661053e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0901694913    	1.55492083e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09028248565   	1.55114113e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09039548      	1.54863927e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09050847435   	1.54525277e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0906214687    	1.54184662e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09073446305   	1.53784687e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0908474574    	1.53651147e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09096045175   	1.53429729e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0910734461    	1.52771027e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09118644045   	1.52632477e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0912994348    	1.52119084e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09141242915   	1.51985551e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0915254235    	1.51465350e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09163841785   	1.50683438e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0917514122    	1.50642352e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09186440655   	1.50058590e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0919774009    	1.49558519e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09209039525   	1.49472471e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0922033896    	1.48613068e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09231638395   	1.48734932e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0924293783    	1.47810093e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09254237265   	1.47819953e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.092655367     	1.46981198e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09276836135   	1.46849862e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0928813557    	1.46248365e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09299435005   	1.45725010e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0931073444    	1.45507758e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09322033875   	1.44774217e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0933333331    	1.44593597e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09344632745   	1.43975498e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0935593218    	1.43405559e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09367231615   	1.43240521e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0937853105    	1.42394481e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09389830485   	1.41998504e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0940112992    	1.41598369e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09412429355   	1.41111938e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0942372879    	1.40623982e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09435028225   	1.40148385e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0944632766    	1.39843076e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09457627095   	1.39273068e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0946892653    	1.38668117e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09480225965   	1.38274122e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.094915254     	1.37712760e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09502824835   	1.37470425e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0951412427    	1.36818940e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09525423705   	1.36338350e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0953672314    	1.35895611e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09548022575   	1.35286697e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0955932201    	1.34998437e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09570621445   	1.34419427e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0958192088    	1.33946122e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09593220315   	1.33427508e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0960451975    	1.33190801e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09615819185   	1.32482978e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0962711862    	1.32325344e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09638418055   	1.31794196e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0964971749    	1.31161052e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09661016925   	1.30803395e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0967231636    	1.30196788e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09683615795   	1.30100705e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0969491523    	1.29348456e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09706214665   	1.29407152e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.097175141     	1.28577530e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09728813535   	1.28169365e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0974011297    	1.27886889e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09751412405   	1.27254027e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0976271184    	1.27051376e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09774011275   	1.26549596e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0978531071    	1.26317631e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09796610145   	1.25648113e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0980790958    	1.25566011e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09819209015   	1.25021859e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0983050845    	1.24630041e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09841807885   	1.24580433e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0985310732    	1.24068935e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09864406755   	1.23877309e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0987570619    	1.23410742e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09887005625   	1.22889008e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0989830506    	1.22812122e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09909604495   	1.22269848e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0992090393    	1.22067079e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09932203365   	1.21972443e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.099435028     	1.21516098e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09954802235   	1.21493011e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0996610167    	1.21051129e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09977401105   	1.20857761e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0998870054    	1.20595825e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09999999975   	1.20285748e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1001129941    	1.20275653e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1002259885    	1.19883980e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1003389828    	1.19964250e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1004519772    	1.19556416e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1005649715    	1.19361723e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1006779659    	1.19255415e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1007909602    	1.18943193e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1009039546    	1.18999781e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1010169489    	1.18447323e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1011299433    	1.18679829e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1012429376    	1.18349032e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.101355932     	1.18361148e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1014689263    	1.18286450e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1015819207    	1.18060966e+01
+# Region type : patch outlet
+# Faces         : 711
+# Area          : 6.64565272e-03
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.101694915     	1.17937540e+01

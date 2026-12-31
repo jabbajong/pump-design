@@ -1,0 +1,6300 @@
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00011299435   	-1.78487781e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0002259887    	-5.01503064e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00033898305   	-1.68637103e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0004519774    	-4.29659068e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00056497175   	-3.81280077e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0006779661    	-3.35860515e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00079096045   	-3.23519643e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0009039548    	-4.35823800e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00101694915   	-3.50282641e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0011299435    	-2.81849976e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00124293785   	-4.37165462e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0013559322    	-3.23660082e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00146892655   	-3.84038152e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0015819209    	-3.12329810e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00169491525   	-3.59600914e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0018079096    	-2.72580571e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00192090395   	-4.75165303e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0020338983    	-2.55860149e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00214689265   	-3.79247885e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.002259887     	-3.24088754e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00237288135   	-3.60960692e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0024858757    	-2.98580449e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00259887005   	-4.12702182e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0027118644    	-3.76017760e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00282485875   	-3.04406717e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0029378531    	-4.32718965e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00305084745   	-3.19133718e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0031638418    	-4.04715121e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00327683615   	-2.79038511e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0033898305    	-4.48693513e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00350282485   	-2.89084461e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0036158192    	-3.74678563e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00372881355   	-3.49035966e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0038418079    	-3.97946882e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00395480225   	-3.16616467e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0040677966    	-4.50789465e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00418079095   	-2.74460600e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0042937853    	-4.77712963e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00440677965   	-2.80130728e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.004519774     	-3.87178981e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00463276835   	-3.26872837e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0047457627    	-4.28013899e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00485875705   	-3.22253480e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0049717514    	-3.17863720e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00508474575   	-4.47889938e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0051977401    	-2.59794521e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00531073445   	-4.17567621e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0054237288    	-3.42499185e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00553672315   	-4.31902128e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0056497175    	-3.22336236e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00576271185   	-3.78322185e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0058757062    	-2.90911468e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00598870055   	-4.24034471e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0061016949    	-2.32816374e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00621468925   	-4.02620324e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0063276836    	-3.10487855e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00644067795   	-2.84457584e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0065536723    	-3.75842194e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00666666665   	-2.90257639e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.006779661     	-3.87648157e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00689265535   	-3.47404315e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0070056497    	-3.39138442e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00711864405   	-3.39076735e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0072316384    	-3.43007046e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00734463275   	-3.75207592e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0074576271    	-2.06488132e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00757062145   	-3.84492749e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0076836158    	-3.13669910e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00779661015   	-4.14037780e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0079096045    	-2.44977157e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00802259885   	-3.83703431e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0081355932    	-3.13209777e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00824858755   	-3.04651385e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0083615819    	-3.82382317e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00847457625   	-2.67470970e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0085875706    	-3.67150993e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00870056495   	-3.92115752e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0088135593    	-2.64009580e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00892655365   	-4.01800470e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.009039548     	-2.64319358e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00915254235   	-3.81096899e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0092655367    	-3.28086302e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00937853105   	-3.36828168e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0094915254    	-2.91278943e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00960451975   	-2.70911811e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0097175141    	-4.12348455e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.00983050845   	-2.88177257e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0099435028    	-3.14461881e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01005649715   	-3.41905575e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0101694915    	-3.05105491e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01028248585   	-4.48026802e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0103954802    	-2.40833267e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01050847455   	-3.64753512e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0106214689    	-3.21981687e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01073446325   	-2.69633607e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0108474576    	-4.19971417e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01096045195   	-1.81551645e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0110734463    	-4.41044553e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01118644065   	-2.07773100e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.011299435     	-4.02105033e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01141242935   	-2.47599844e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0115254237    	-3.31000558e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01163841805   	-3.36643875e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0117514124    	-2.48559539e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01186440675   	-3.72101560e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0119774011    	-2.23292069e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01209039545   	-3.48455893e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0122033898    	-3.31764187e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01231638415   	-2.31799242e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0124293785    	-4.04425552e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01254237285   	-2.62881926e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0126553672    	-2.86693385e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01276836155   	-3.14137487e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0128813559    	-3.21255310e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01299435025   	-3.03268578e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0131073446    	-2.47588731e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01322033895   	-3.23660289e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0133333333    	-3.27876042e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01344632765   	-2.92289710e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.013559322     	-2.85378788e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01367231635   	-2.67258399e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0137853107    	-3.39177044e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01389830505   	-3.06901021e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0140112994    	-2.81561604e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01412429375   	-3.71795715e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0142372881    	-2.29128239e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01435028245   	-3.39223233e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0144632768    	-3.00757229e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01457627115   	-3.35808357e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0146892655    	-2.26104915e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01480225985   	-3.73735545e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0149152542    	-2.18744993e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01502824855   	-3.01242129e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0151412429    	-4.05655190e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01525423725   	-2.61537605e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0153672316    	-3.73562085e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01548022595   	-1.90718077e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0155932203    	-4.25237412e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01570621465   	-1.61781553e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.015819209     	-4.24799425e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01593220335   	-2.99621174e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0160451977    	-2.90520333e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01615819205   	-3.71586444e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0162711864    	-2.37160434e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01638418075   	-3.90997791e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0164971751    	-2.01212321e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01661016945   	-4.14994007e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0167231638    	-2.39418182e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01683615815   	-3.74378830e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0169491525    	-3.09776611e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01706214685   	-2.27161085e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0171751412    	-3.65825428e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01728813555   	-2.80014473e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0174011299    	-3.46598086e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01751412425   	-3.64261594e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0176271186    	-2.47964837e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01774011295   	-3.60038554e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0178531073    	-3.06455298e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01796610165   	-2.36563458e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.018079096     	-3.86590156e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01819209035   	-2.13329514e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0183050847    	-3.89990103e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01841807905   	-2.63024190e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0185310734    	-3.38388596e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01864406775   	-2.99798690e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0187570621    	-2.49050228e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01887005645   	-3.82442501e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0189830508    	-1.86127418e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01909604515   	-3.72398025e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0192090395    	-3.00190828e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01932203385   	-2.72158759e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0194350282    	-3.38670936e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01954802255   	-2.50045807e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0196610169    	-3.79234948e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01977401125   	-1.90807164e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0198870056    	-3.67076696e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.01999999995   	-2.65064362e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0201129943    	-3.10071029e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02022598865   	-3.12905023e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.020338983     	-3.29172410e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02045197735   	-2.41029920e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0205649717    	-3.58826715e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02067796605   	-2.44102106e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0207909604    	-2.93430971e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02090395475   	-2.81916054e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0210169491    	-2.89227630e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02112994345   	-3.58916592e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0212429378    	-2.43648760e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02135593215   	-3.65839194e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0214689265    	-2.29663470e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02158192085   	-2.91139260e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0216949152    	-3.25889703e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02180790955   	-3.12375615e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0219209039    	-3.11136051e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02203389825   	-2.39023663e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0221468926    	-4.27456085e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02225988695   	-2.09872695e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0223728813    	-3.32161003e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02248587565   	-3.79341363e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02259887      	-2.34118333e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02271186435   	-4.25262225e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0228248587    	-2.00965517e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02293785305   	-3.22380114e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0230508474    	-4.16736781e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02316384175   	-2.53431437e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0232768361    	-3.99680110e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02338983045   	-2.52256224e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0235028248    	-3.26044125e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02361581915   	-2.89206201e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0237288135    	-3.23028927e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02384180785   	-2.94985499e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0239548022    	-3.85664410e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02406779655   	-2.83746257e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0241807909    	-3.68709822e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02429378525   	-3.10658808e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0244067796    	-3.67597059e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02451977395   	-2.65799237e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0246327683    	-3.63420161e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02474576265   	-2.95441974e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.024858757     	-2.82921991e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02497175135   	-3.68366301e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0250847457    	-2.17086971e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02519774005   	-4.67122181e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0253107344    	-1.50559022e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02542372875   	-4.56230593e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0255367231    	-2.10300193e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02564971745   	-3.44707214e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0257627118    	-3.75615733e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02587570615   	-2.28853768e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0259887005    	-4.45443469e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02610169485   	-2.17554432e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0262146892    	-3.45689008e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02632768355   	-3.44751695e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0264406779    	-3.35201202e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02655367225   	-3.34965119e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0266666666    	-3.07027120e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02677966095   	-3.19928404e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0268926553    	-2.99341035e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02700564965   	-4.14283551e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.027118644     	-2.22252828e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02723163835   	-4.03424720e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0273446327    	-2.91878319e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02745762705   	-2.98475349e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0275706214    	-3.82463203e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02768361575   	-2.38712804e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0277966101    	-3.95218210e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02790960445   	-3.30494554e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0280225988    	-3.09461643e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02813559315   	-3.32581413e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0282485875    	-3.98908581e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02836158185   	-2.61584431e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0284745762    	-3.42250426e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02858757055   	-4.26747449e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0287005649    	-2.67778303e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02881355925   	-3.21902873e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0289265536    	-4.06374805e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02903954795   	-3.02387106e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0291525423    	-3.78864778e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02926553665   	-3.41534340e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.029378531     	-3.68434732e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02949152535   	-3.25633626e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0296045197    	-3.44566346e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02971751405   	-2.96762716e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0298305084    	-4.30900264e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.02994350275   	-2.49792175e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0300564971    	-4.40234154e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03016949145   	-3.37340909e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0302824858    	-3.01739318e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03039548015   	-3.73973989e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0305084745    	-3.36117500e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03062146885   	-1.47441591e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0307344632    	-4.77257735e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03084745755   	-3.03616529e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0309604519    	-3.80357847e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03107344625   	-4.23003314e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0311864406    	-2.14428971e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03129943495   	-3.99089052e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0314124293    	-3.19675077e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03152542365   	-3.38151263e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.031638418     	-3.28861112e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03175141235   	-3.18493646e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0318644067    	-2.94908807e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03197740105   	-3.84094643e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0320903954    	-1.95971783e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03220338975   	-4.18287618e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0323163841    	-2.89543667e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03242937845   	-3.29231512e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0325423728    	-3.33491150e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03265536715   	-3.02073277e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0327683615    	-3.04532215e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03288135585   	-3.00224863e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0329943502    	-4.20898458e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03310734455   	-2.02786973e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0332203389    	-3.27224641e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03333333325   	-3.02531542e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0334463276    	-2.24154649e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03355932195   	-3.82024281e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0336723163    	-3.05022880e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03378531065   	-3.58646305e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.033898305     	-2.85511928e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03401129935   	-3.17808014e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0341242937    	-2.82830585e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03423728805   	-3.33676632e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0343502824    	-2.75432208e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03446327675   	-2.80270577e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0345762711    	-3.35620390e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03468926545   	-2.36017556e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0348022598    	-4.11724497e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03491525415   	-2.49264608e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0350282485    	-3.64952163e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03514124285   	-2.53823819e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0352542372    	-4.02795124e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03536723155   	-2.41972777e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0354802259    	-4.12327535e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03559322025   	-2.13074861e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0357062146    	-4.45165864e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03581920895   	-2.81554599e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0359322033    	-2.13069602e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03604519765   	-4.28672525e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.036158192     	-2.09656531e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03627118635   	-3.97332305e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0363841807    	-2.28177209e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03649717505   	-3.83267387e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0366101694    	-2.97368443e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03672316375   	-3.48790200e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0368361581    	-3.47179272e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03694915245   	-3.23930568e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0370621468    	-3.27944542e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03717514115   	-3.80341516e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0372881355    	-2.34813800e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03740112985   	-4.38540048e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0375141242    	-1.86348763e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03762711855   	-3.86047206e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0377401129    	-2.58952998e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03785310725   	-3.80825813e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0379661016    	-2.46851253e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03807909595   	-4.42437109e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0381920903    	-3.06945356e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03830508465   	-3.04582920e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.038418079     	-3.23452893e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03853107335   	-2.85785744e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0386440677    	-3.18753196e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03875706205   	-3.07706118e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0388700564    	-3.15217160e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03898305075   	-3.17390980e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0390960451    	-3.64676268e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03920903945   	-2.44941711e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0393220338    	-3.52671282e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03943502815   	-2.83150873e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0395480225    	-3.19774232e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03966101685   	-3.47400699e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0397740112    	-3.14257014e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.03988700555   	-2.84549005e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0399999999    	-2.99314894e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04011299425   	-4.38435570e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0402259886    	-2.22410508e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04033898295   	-3.32222523e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0404519773    	-2.50745746e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04056497165   	-4.78869885e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.040677966     	-2.15481712e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04079096035   	-2.62597002e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0409039547    	-4.73815856e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04101694905   	-1.64591915e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0411299434    	-3.82483855e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04124293775   	-2.94506555e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0413559321    	-2.72579777e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04146892645   	-3.45113194e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0415819208    	-3.34915315e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04169491515   	-3.36033842e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0418079095    	-2.35519958e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04192090385   	-4.19916396e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0420338982    	-2.65150049e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04214689255   	-3.65485667e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0422598869    	-2.79914000e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04237288125   	-3.00773419e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0424858756    	-2.24417928e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04259886995   	-4.80050321e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0427118643    	-1.79976276e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04282485865   	-3.61389739e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.042937853     	-2.73315117e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04305084735   	-2.95204190e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0431638417    	-2.71595140e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04327683605   	-3.66042103e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0433898304    	-3.43675329e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04350282475   	-2.66624981e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0436158191    	-4.49034739e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04372881345   	-2.04703440e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0438418078    	-3.62475619e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04395480215   	-2.41679942e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0440677965    	-4.28349839e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04418079085   	-1.93002904e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0442937852    	-3.63999802e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04440677955   	-3.17669380e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0445197739    	-3.42951391e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04463276825   	-2.86163325e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0447457626    	-3.96173110e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04485875695   	-2.34924609e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0449717513    	-4.21318898e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04508474565   	-2.32652324e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04519774      	-3.42392689e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04531073435   	-2.61112118e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0454237287    	-4.02175440e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04553672305   	-2.64366997e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0456497174    	-2.72440928e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04576271175   	-4.18374236e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0458757061    	-1.88058719e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04598870045   	-3.62436558e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0461016948    	-3.52137910e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04621468915   	-3.54340788e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0463276835    	-2.99796957e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04644067785   	-3.57188413e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0465536722    	-2.58040932e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04666666655   	-3.74965407e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0467796609    	-2.22631257e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04689265525   	-3.77952366e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0470056496    	-2.99026351e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04711864395   	-2.59798871e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0472316383    	-3.43628232e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04734463265   	-2.72403462e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.047457627     	-3.59240803e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04757062135   	-3.22460107e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0476836157    	-3.47807529e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04779661005   	-3.19946939e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0479096044    	-3.43086415e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04802259875   	-3.60261725e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0481355931    	-2.04321818e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04824858745   	-3.85588042e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0483615818    	-2.88554418e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04847457615   	-4.18386535e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0485875705    	-2.44170368e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04870056485   	-3.95259952e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0488135592    	-3.33732352e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04892655355   	-2.75076721e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0490395479    	-4.05491524e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04915254225   	-2.86560123e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0492655366    	-3.47396677e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04937853095   	-4.11451506e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0494915253    	-2.81917967e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04960451965   	-3.79223003e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.049717514     	-3.15278614e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.04983050835   	-3.45251626e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0499435027    	-3.54296295e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05005649705   	-3.62040810e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0501694914    	-2.64936292e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05028248575   	-3.05018848e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0503954801    	-4.32060392e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05050847445   	-2.65591584e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0506214688    	-3.94121850e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05073446315   	-2.63699905e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0508474575    	-3.92802579e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05096045185   	-4.73369418e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0510734462    	-2.18049590e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05118644055   	-3.96483178e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0512994349    	-3.65238086e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05141242925   	-2.33312996e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0515254236    	-4.63422545e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05163841795   	-1.48802921e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0517514123    	-4.97804109e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05186440665   	-1.76045144e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.051977401     	-4.65443003e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05209039535   	-2.25572995e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0522033897    	-3.71948225e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05231638405   	-3.61831868e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0524293784    	-2.27037537e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05254237275   	-4.13908134e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0526553671    	-2.32564542e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05276836145   	-3.74224144e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0528813558    	-3.52078621e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05299435015   	-2.23417204e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0531073445    	-4.36957225e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05322033885   	-2.86103780e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0533333332    	-2.91377989e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05344632755   	-3.21119547e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0535593219    	-3.28700205e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05367231625   	-3.02625533e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0537853106    	-2.76985160e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05389830495   	-3.29707634e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0540112993    	-3.63758679e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05412429365   	-2.84609500e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.054237288     	-3.29628230e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05435028235   	-2.50766962e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0544632767    	-3.71359152e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05457627105   	-2.94646409e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0546892654    	-3.27836214e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05480225975   	-3.53442917e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0549152541    	-2.67046231e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05502824845   	-3.58088839e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0551412428    	-3.02565309e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05525423715   	-3.48752846e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0553672315    	-2.46419493e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05548022585   	-4.07702711e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0555932202    	-2.06237280e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05570621455   	-3.62927205e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0558192089    	-3.82822105e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05593220325   	-2.89018618e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0560451976    	-4.01728888e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05615819195   	-1.92773670e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0562711863    	-4.48181124e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05638418065   	-1.78722931e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.056497175     	-4.43691489e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05661016935   	-3.28662146e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0567231637    	-2.97862156e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05683615805   	-3.90265065e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0569491524    	-2.73679468e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05706214675   	-3.77298589e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0571751411    	-2.73162097e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05728813545   	-4.25665825e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0574011298    	-2.61144369e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05751412415   	-3.99105238e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0576271185    	-3.52006899e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05774011285   	-2.51278195e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0578531072    	-3.80225290e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05796610155   	-3.07703225e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0580790959    	-3.80271441e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05819209025   	-3.89895023e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0583050846    	-2.76632279e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05841807895   	-4.12174697e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0585310733    	-3.10979675e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05864406765   	-2.86849378e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.058757062     	-4.09285692e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05887005635   	-2.52584568e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0589830507    	-4.11522567e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05909604505   	-2.92210215e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0592090394    	-3.76072545e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05932203375   	-3.37155012e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0594350281    	-2.84124266e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05954802245   	-3.75741335e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0596610168    	-2.46776365e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05977401115   	-4.11717167e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0598870055    	-3.12409817e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.05999999985   	-3.28704809e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0601129942    	-3.64257681e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06022598855   	-2.70064596e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0603389829    	-4.41954278e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06045197725   	-2.17403089e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0605649716    	-3.97585280e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06067796595   	-2.78376404e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0607909603    	-3.32577818e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06090395465   	-3.57041096e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.061016949     	-3.33633299e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06112994335   	-2.91470584e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0612429377    	-3.74437738e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06135593205   	-3.03486178e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0614689264    	-2.82087002e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06158192075   	-3.21135114e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0616949151    	-3.00669307e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06180790945   	-3.90465215e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0619209038    	-2.54972217e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06203389815   	-4.13862820e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0621468925    	-2.21318882e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06225988685   	-3.33319786e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0623728812    	-3.14604539e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06248587555   	-3.55167985e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0625988699    	-3.11187865e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06271186425   	-2.56200326e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0628248586    	-4.54261074e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06293785295   	-2.17741725e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0630508473    	-3.47440814e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06316384165   	-4.03742883e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.063276836     	-2.16918059e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06338983035   	-4.57945124e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0635028247    	-2.01455774e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06361581905   	-3.45546987e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0637288134    	-4.18582303e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06384180775   	-2.54649904e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0639548021    	-4.29919280e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06406779645   	-2.44539303e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0641807908    	-3.45417083e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06429378515   	-2.98888920e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0644067795    	-3.19685706e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06451977385   	-3.03475405e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0646327682    	-4.02591280e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06474576255   	-2.85138287e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0648587569    	-3.72964008e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06497175125   	-3.10859861e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0650847456    	-3.73429528e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06519773995   	-2.63293312e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0653107343    	-3.77739565e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06542372865   	-3.00980884e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.065536723     	-2.85260442e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06564971735   	-3.64110014e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0657627117    	-2.33381819e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06587570605   	-4.71649419e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0659887004    	-1.60959229e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06610169475   	-4.46890250e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0662146891    	-2.39658323e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06632768345   	-3.30878728e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0664406778    	-3.98511741e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06655367215   	-2.23219617e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0666666665    	-4.53442053e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06677966085   	-2.32266263e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0668926552    	-3.42214830e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06700564955   	-3.56591063e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0671186439    	-3.39560984e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06723163825   	-3.56944541e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0673446326    	-3.12678020e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06745762695   	-3.24312993e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0675706213    	-3.10902561e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06768361565   	-4.09762599e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06779661      	-2.42902582e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06790960435   	-4.14884649e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0680225987    	-2.89043379e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06813559305   	-3.16013450e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0682485874    	-3.93572074e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06836158175   	-2.40177088e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0684745761    	-3.99836755e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06858757045   	-3.52131579e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0687005648    	-3.16574532e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06881355915   	-3.38057208e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0689265535    	-3.96430306e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06903954785   	-2.83934583e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0691525422    	-3.49969972e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06926553655   	-4.20986040e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0693785309    	-2.78740296e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06949152525   	-3.46320679e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0696045196    	-4.09976547e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06971751395   	-2.89379498e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0698305083    	-4.24437471e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.06994350265   	-3.10411617e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.070056497     	-4.01884866e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07016949135   	-3.14874335e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0702824857    	-3.49715698e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07039548005   	-3.15045271e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0705084744    	-4.16333575e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07062146875   	-2.82567530e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0707344631    	-4.43204564e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07084745745   	-3.26405666e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0709604518    	-3.57647094e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07107344615   	-3.47097942e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0711864405    	-3.61923233e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07129943485   	-1.28654577e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0714124292    	-5.06303020e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07152542355   	-2.94731592e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0716384179    	-3.85564594e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07175141225   	-4.33464967e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0718644066    	-2.25928829e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07197740095   	-4.03864942e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0720903953    	-3.15509681e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07220338965   	-3.62035645e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.072316384     	-3.16131899e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07242937835   	-3.43730662e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0725423727    	-2.95726898e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07265536705   	-3.89893793e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0727683614    	-2.05354933e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07288135575   	-4.33601796e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0729943501    	-2.85194097e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07310734445   	-3.53490151e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0732203388    	-3.28164094e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07333333315   	-3.19237054e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0734463275    	-3.10730784e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07355932185   	-3.03772275e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0736723162    	-4.49483119e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07378531055   	-2.17843793e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0738983049    	-3.42766543e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07401129925   	-3.06236873e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0741242936    	-2.37310948e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07423728795   	-4.08045178e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0743502823    	-3.02659092e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07446327665   	-3.91085440e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.074576271     	-2.98372574e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07468926535   	-3.31273664e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0748022597    	-3.05664464e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07491525405   	-3.41635603e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0750282484    	-2.94174572e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07514124275   	-3.03333483e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0752542371    	-3.23093480e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07536723145   	-2.84285260e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0754802258    	-4.01420315e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07559322015   	-2.91721962e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0757062145    	-3.59443979e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07581920885   	-2.91914680e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0759322032    	-4.15817608e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07604519755   	-2.51091833e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0761581919    	-4.50217668e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07627118625   	-2.22748861e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0763841806    	-4.88986802e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07649717495   	-2.76439624e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0766101693    	-2.55570856e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07672316365   	-4.37204907e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.076836158     	-2.17131084e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07694915235   	-4.40166267e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0770621467    	-2.32768566e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07717514105   	-4.28069210e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0772881354    	-3.01436005e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07740112975   	-3.77593447e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0775141241    	-3.83020263e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07762711845   	-3.40317519e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0777401128    	-3.45426423e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07785310715   	-4.18865964e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0779661015    	-2.47989551e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07807909585   	-4.65932080e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0781920902    	-1.88029776e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07830508455   	-4.40799842e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0784180789    	-2.77273887e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07853107325   	-3.96918923e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0786440676    	-2.87735845e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07875706195   	-4.65628114e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0788700563    	-3.42358699e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07898305065   	-3.11953610e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.079096045     	-3.57350374e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07920903935   	-2.92856633e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0793220337    	-3.48122258e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07943502805   	-3.47097550e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0795480224    	-3.20723300e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07966101675   	-3.56085543e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0797740111    	-3.75384624e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.07988700545   	-2.74919302e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0799999998    	-3.82134367e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08011299415   	-2.90846803e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0802259885    	-3.47048039e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08033898285   	-3.65196625e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0804519772    	-3.40682667e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08056497155   	-2.90797947e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0806779659    	-3.16939360e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08079096025   	-4.72903885e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0809039546    	-2.24731465e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08101694895   	-3.69301120e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0811299433    	-2.79474285e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08124293765   	-4.93676733e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.081355932     	-2.56894777e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08146892635   	-2.48532294e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0815819207    	-5.17699611e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08169491505   	-1.61150881e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0818079094    	-4.06329768e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08192090375   	-2.91461254e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0820338981    	-3.12149672e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08214689245   	-3.46696812e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0822598868    	-3.59658638e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08237288115   	-3.49181196e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0824858755    	-2.44027681e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08259886985   	-4.39749244e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0827118642    	-2.85723318e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08282485855   	-3.65733362e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0829378529    	-3.06860421e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08305084725   	-2.96942671e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0831638416    	-2.56402379e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08327683595   	-4.73884701e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0833898303    	-2.08703444e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08350282465   	-3.72163458e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.083615819     	-2.84364750e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08372881335   	-3.12373068e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0838418077    	-2.87517140e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08395480205   	-3.77405679e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0840677964    	-3.50953921e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08418079075   	-2.84495388e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0842937851    	-4.64526723e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08440677945   	-2.31044475e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0845197738    	-3.65228124e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08463276815   	-2.67822345e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0847457625    	-4.43518953e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08485875685   	-2.06315779e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0849717512    	-3.75086952e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08508474555   	-3.28503368e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0851977399    	-3.80119093e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08531073425   	-2.82019994e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0854237286    	-4.28071124e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08553672295   	-2.43078133e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0856497173    	-4.45640887e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08576271165   	-2.44659087e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.085875706     	-3.63580801e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08598870035   	-2.69998966e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0861016947    	-4.30701036e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08621468905   	-2.85414621e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0863276834    	-2.75335889e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08644067775   	-4.46563318e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0865536721    	-1.99975984e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08666666645   	-3.88138201e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0867796608    	-3.58424860e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08689265515   	-3.82677716e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0870056495    	-3.12294602e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08711864385   	-3.79192458e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0872316382    	-2.67804721e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08734463255   	-3.88682646e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0874576269    	-2.35373539e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08757062125   	-3.90957952e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0876836156    	-3.12923522e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08779660995   	-2.71977178e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0879096043    	-3.78440471e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08802259865   	-2.60637687e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.088135593     	-3.89093354e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08824858735   	-3.31470776e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0883615817    	-3.79488537e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08847457605   	-3.23356529e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0885875704    	-3.54923148e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08870056475   	-3.63820487e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0888135591    	-2.01037416e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08892655345   	-4.13960242e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0890395478    	-2.83623749e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08915254215   	-4.52441280e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0892655365    	-2.48321544e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08937853085   	-4.09275600e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0894915252    	-3.38361612e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08960451955   	-2.83412918e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0897175139    	-4.16197449e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.08983050825   	-2.90530894e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0899435026    	-3.69985626e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09005649695   	-4.00972780e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0901694913    	-3.10455426e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09028248565   	-3.72480659e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09039548      	-3.28548141e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09050847435   	-3.63621405e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0906214687    	-3.50343159e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09073446305   	-3.77142517e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0908474574    	-2.77874281e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09096045175   	-3.07872246e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0910734461    	-4.48892363e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09118644045   	-2.76160257e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0912994348    	-3.99995041e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09141242915   	-2.59723861e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0915254235    	-4.00799682e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09163841785   	-4.66662486e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0917514122    	-2.23981398e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09186440655   	-4.01633932e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0919774009    	-3.66092493e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09209039525   	-2.33674282e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0922033896    	-4.76943437e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09231638395   	-1.56345530e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0924293783    	-4.96865202e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09254237265   	-1.80488937e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.092655367     	-4.67647667e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09276836135   	-2.25969456e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0928813557    	-3.76775507e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09299435005   	-3.56532375e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0931073444    	-2.45197311e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09322033875   	-4.16851706e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0933333331    	-2.31665029e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09344632745   	-3.76305424e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0935593218    	-3.57897183e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09367231615   	-2.24618435e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0937853105    	-4.44798924e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09389830485   	-2.98847490e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0940112992    	-3.00238669e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09412429355   	-3.28417367e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0942372879    	-3.23538730e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09435028225   	-3.23988950e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0944632766    	-2.67176640e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09457627095   	-3.50794273e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0946892653    	-3.65396594e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09480225965   	-2.96130389e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.094915254     	-3.47581698e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09502824835   	-2.52068974e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0951412427    	-3.81504409e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09525423705   	-3.19896220e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0953672314    	-3.17500172e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09548022575   	-3.68383020e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0955932201    	-2.64169727e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09570621445   	-3.58456889e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0958192088    	-3.26815505e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09593220315   	-3.42528136e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0960451975    	-2.55429650e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09615819185   	-4.06274003e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0962711862    	-2.26039759e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09638418055   	-3.57078466e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0964971749    	-3.85487637e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09661016925   	-2.96818032e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0967231636    	-3.87033775e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09683615795   	-2.16670374e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0969491523    	-4.32077289e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09706214665   	-1.75291533e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.097175141     	-4.56998758e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09728813535   	-3.27928997e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0974011297    	-2.95477831e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09751412405   	-3.97267406e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0976271184    	-2.77411830e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09774011275   	-3.62485037e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0978531071    	-2.87069327e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09796610145   	-4.29912410e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0980790958    	-2.41785881e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09819209015   	-3.98024473e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0983050845    	-3.46596515e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09841807885   	-2.48461498e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0985310732    	-3.85721604e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09864406755   	-3.00572125e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0987570619    	-3.78884846e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09887005625   	-4.00921074e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0989830506    	-2.68001342e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09909604495   	-4.13976277e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0992090393    	-3.16551214e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09932203365   	-2.78019360e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.099435028     	-4.00735242e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09954802235   	-2.58612499e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0996610167    	-4.03202770e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09977401105   	-3.20739898e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.0998870054    	-3.44561953e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.09999999975   	-3.62680016e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1001129941    	-2.75615567e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1002259885    	-3.88721968e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1003389828    	-2.51304183e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1004519772    	-4.00393742e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1005649715    	-3.41954047e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1006779659    	-3.15581156e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1007909602    	-3.76960845e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1009039546    	-2.66438277e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1010169489    	-4.56147816e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1011299433    	-2.15912100e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1012429376    	-3.94589650e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.101355932     	-2.86359420e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1014689263    	-3.18173980e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.1015819207    	-3.66608065e+02
+# Region type : patch inlet
+# Faces         : 1561
+# Area          : 1.41285149e-02
+# Scale factor  : 1.00000000e+00
+# Weight field  : phi
+# Time          	weightedAverage(ptot)
+0.101694915     	-3.39350617e+02
