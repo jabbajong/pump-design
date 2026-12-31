@@ -1,0 +1,397 @@
+{
+ "rotating_mass_kg": 1447,
+ "cg_above_trunnion_mm": -148,
+ "moment_horizontal_complete_Nm": -2106,
+ "moment_while_stripping_Nm": [
+  [
+   1,
+   "Remove intake screens",
+   -2106
+  ],
+  [
+   2,
+   "Uncouple stirring jet; pull it clear and lift it out",
+   -2020
+  ],
+  [
+   3,
+   "Undo crossover joint and suction flange; drop bottom spool",
+   -1943
+  ],
+  [
+   4,
+   "Remove crossover upper spool",
+   -1356
+  ],
+  [
+   5,
+   "Remove outlet diffuser 1",
+   -1161
+  ],
+  [
+   6,
+   "Remove riser strap",
+   -1071
+  ],
+  [
+   7,
+   "Take off riser spool",
+   -1055
+  ],
+  [
+   8,
+   "Remove outlet diffuser 2",
+   -774
+  ],
+  [
+   9,
+   "Draw out outlet insert 1",
+   -674
+  ],
+  [
+   10,
+   "Draw out outlet insert 2",
+   -637
+  ],
+  [
+   11,
+   "Run the bottom nuts off; leave the studs in to carry the plates",
+   -595
+  ],
+  [
+   12,
+   "Remove bottom cover",
+   -586
+  ],
+  [
+   13,
+   "Remove front wear disc 2",
+   214
+  ],
+  [
+   14,
+   "Remove casing ring 2 with its liner",
+   399
+  ],
+  [
+   15,
+   "Undo retainer bolts and plate",
+   687
+  ],
+  [
+   16,
+   "Pull impeller 2",
+   704
+  ],
+  [
+   17,
+   "Remove diaphragm, back discs and bush",
+   921
+  ],
+  [
+   18,
+   "Lift out key 2",
+   1895
+  ],
+  [
+   19,
+   "Slide off sleeve",
+   1896
+  ],
+  [
+   20,
+   "Pull impeller 1",
+   1927
+  ],
+  [
+   21,
+   "Remove casing ring 1 with its liner",
+   2126
+  ],
+  [
+   22,
+   "Remove front wear disc 1",
+   2386
+  ],
+  [
+   23,
+   "Pull the casing studs out of the top cover",
+   2546
+  ]
+ ],
+ "cg_above_trunnion_upright_mm": [
+  [
+   24,
+   "Remove coupling guards",
+   265
+  ],
+  [
+   25,
+   "Unbolt and lift motor",
+   -163
+  ],
+  [
+   26,
+   "Lift out coupling element and stool",
+   -211
+  ],
+  [
+   27,
+   "Pull pump coupling hub",
+   -217
+  ],
+  [
+   28,
+   "Pull tilt lock pins",
+   -217
+  ],
+  [
+   29,
+   "Remove trunnion keepers",
+   -217
+  ],
+  [
+   30,
+   "Unbolt housing from column; lift bearing cartridge out",
+   -784
+  ],
+  [
+   31,
+   "Take intake column off top cover",
+   -1033
+  ],
+  [
+   32,
+   "Slide off V-ring",
+   -1033
+  ],
+  [
+   33,
+   "Remove lower bearing cover",
+   -1033
+  ],
+  [
+   34,
+   "Remove upper bearing cover",
+   -1033
+  ],
+  [
+   35,
+   "Press shaft with bearings up out of housing",
+   -1033
+  ]
+ ],
+ "tilt_clashes": [],
+ "steps": [
+  {
+   "step": 1,
+   "text": "Remove intake screens",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 2,
+   "text": "Uncouple stirring jet; pull it clear and lift it out",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 3,
+   "text": "Undo crossover joint and suction flange; drop bottom spool",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 4,
+   "text": "Remove crossover upper spool",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 5,
+   "text": "Remove outlet diffuser 1",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 6,
+   "text": "Remove riser strap",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 7,
+   "text": "Take off riser spool",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 8,
+   "text": "Remove outlet diffuser 2",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 9,
+   "text": "Draw out outlet insert 1",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 10,
+   "text": "Draw out outlet insert 2",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 11,
+   "text": "Run the bottom nuts off; leave the studs in to carry the plates",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 12,
+   "text": "Remove bottom cover",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 13,
+   "text": "Remove front wear disc 2",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 14,
+   "text": "Remove casing ring 2 with its liner",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 15,
+   "text": "Undo retainer bolts and plate",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 16,
+   "text": "Pull impeller 2",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 17,
+   "text": "Remove diaphragm, back discs and bush",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 18,
+   "text": "Lift out key 2",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 19,
+   "text": "Slide off sleeve",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 20,
+   "text": "Pull impeller 1",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 21,
+   "text": "Remove casing ring 1 with its liner",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 22,
+   "text": "Remove front wear disc 1",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 23,
+   "text": "Pull the casing studs out of the top cover",
+   "tilted": true,
+   "issues": []
+  },
+  {
+   "step": 24,
+   "text": "Remove coupling guards",
+   "tilted": false,
+   "issues": []
+  },
+  {
+   "step": 25,
+   "text": "Unbolt and lift motor",
+   "tilted": false,
+   "issues": []
+  },
+  {
+   "step": 26,
+   "text": "Lift out coupling element and stool",
+   "tilted": false,
+   "issues": []
+  },
+  {
+   "step": 27,
+   "text": "Pull pump coupling hub",
+   "tilted": false,
+   "issues": []
+  },
+  {
+   "step": 28,
+   "text": "Pull tilt lock pins",
+   "tilted": false,
+   "issues": []
+  },
+  {
+   "step": 29,
+   "text": "Remove trunnion keepers",
+   "tilted": false,
+   "issues": []
+  },
+  {
+   "step": 30,
+   "text": "Unbolt housing from column; lift bearing cartridge out",
+   "tilted": false,
+   "issues": []
+  },
+  {
+   "step": 31,
+   "text": "Take intake column off top cover",
+   "tilted": false,
+   "issues": []
+  },
+  {
+   "step": 32,
+   "text": "Slide off V-ring",
+   "tilted": false,
+   "issues": []
+  },
+  {
+   "step": 33,
+   "text": "Remove lower bearing cover",
+   "tilted": false,
+   "issues": []
+  },
+  {
+   "step": 34,
+   "text": "Remove upper bearing cover",
+   "tilted": false,
+   "issues": []
+  },
+  {
+   "step": 35,
+   "text": "Press shaft with bearings up out of housing",
+   "tilted": false,
+   "issues": []
+  }
+ ]
+}
